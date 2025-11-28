@@ -7,8 +7,7 @@ Una aplicación web desarrollada con **Node.js**, **Express** y **MySQL** que pe
 ## 👁️ Conoce nuestro proyecto
 
 Visita nuestro gestor de proyectos en:  
-https://angelicagh.github.io/project-promo-51-module-3-team-3/
-
+https://angiebeta.github.io/project-promo-51-module-3-team-3/
 ---
 
 ## 🚀 Características principales
